@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="How Porter accesses, uses and discards Google account data in the Mac preview.">
+<meta name="description" content="How Porter reads, uses, keeps and shares Google account data.">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Privacy policy · Porter</title>
@@ -13,26 +13,26 @@
 <header><a class="brand" href="./" aria-label="Porter home">Porter</a><nav aria-label="Main"><a href="privacy.html" aria-current="page">Privacy policy</a> <a href="terms.html">Terms of service</a></nav></header>
 <main>
 <article>
-<div class="kicker">Porter · 17 December 2026</div>
+<div class="kicker">Porter · 31 December 2026</div>
 <h1>Privacy policy</h1>
-<p class="lead">You can use the demo without Google. The connection check and inbox reader each ask for a separate permission.</p>
+<p class="lead">Porter is a private app for one person. It runs on that person's own Mac and helps them answer their email.</p>
 <h2>What Porter reads</h2>
-<p>When you start the check and approve it in Google, Porter requests the Gmail metadata permission. This permits access to mailbox headers and labels across your account. Porter uses it to retrieve your email address, up to five inbox message IDs and their Subject headers. It displays the address and subjects on your Mac.</p>
-<p>The check does not retrieve message bodies or attachments. It cannot send, edit, delete or mark messages as read. It does not run in the background.</p>
-<h2>Reading your inbox</h2>
-<p>Open Gmail requests read only permission. This can cover all messages, attachments and settings in your account. Porter verifies the account address before requesting labels and inbox conversations. It uses message headers, dates, labels and snippets to display the list. It requests a conversation when selected, including earlier messages that may be outside the inbox.</p>
-<p>Porter displays message text. It ignores attachment parts that may arrive with the message and does not request separate attachment downloads or remote images. Search filters loaded previews on the Mac. Refresh and Load more request additional data. The reader cannot send mail, change labels, mark messages read or delete them.</p>
-<h2>Where the data goes</h2>
-<p>The Mac app communicates directly with Google over HTTPS. It processes the results in memory. It does not save returned messages or access tokens to disk, import them into the demo or send them to this website, AI providers or other third parties. Porter does not sell Google data, use it for advertising or use it to train models.</p>
-<p>Porter follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements, when using or transferring information received from Google APIs.</p>
-<h2>Closing the preview and revoking access</h2>
-<p>To restrict access to the intended account, the developer sets up a local file with hashes of the expected account address and client ID. These remain on the device until the file is removed.</p>
-<p>Close the check window to dismiss its results. The reader keeps loaded previews and recent conversations in memory. Disconnect Gmail, Pause all, locking or sleeping the Mac, quitting Porter or session expiry ends access in the app. Porter keeps no Gmail archive to delete. Google may retain your permission after you close the window. To revoke it, open <a href="https://myaccount.google.com/connections">Google Account connections</a>, select Porter and remove access. Keep any downloaded desktop client file private and delete it separately when you no longer need it.</p>
-<h2>Local workspace and website</h2>
-<p>Demo messages and any tasks or notes you enter are separate from Gmail. Local workspace records can remain on your Mac between sessions. Use fictional data while testing and remove personal entries from the workspace when you finish.</p>
+<p>With your permission in Google, Porter uses the Gmail modify permission. It reads your emails, labels, signature and account address so it can show threads and draft replies. It looks at the last 14 days when it starts, then at new mail as it arrives. It shows the names of attachments and does not download them.</p>
+<h2>What Porter changes</h2>
+<p>Porter sends an email only when you press Send, to the people shown on the screen. An optional sorting tool can add labels to your mail. Porter does not delete, archive or forward email, and it does not change your Gmail settings.</p>
+<h2>What goes to AI</h2>
+<p>To sort mail and draft replies, Porter sends the text of an email thread and a few of your earlier sent emails to Anthropic, the company behind Claude. Card numbers, passwords and codes that Porter recognises are removed first. Anthropic handles this data under its commercial terms and may keep it for up to 30 days or longer where its policies or the law require.</p>
+<p>Email that Porter recognises as coming from banks, health providers, schools or government is never sent to AI, and nor is any thread they are on. You can add or remove senders. Porter recognises these by address and name, so it can miss one.</p>
+<h2>What stays on your Mac</h2>
+<p>Porter keeps the emails on your current list, your drafts, the replies you sent and what it learned from your edits in one private file on your Mac. Your Google sign-in is kept in the Mac's Keychain. If the optional sorting tool is on, it keeps its own records on the same Mac.</p>
+<p>Porter does not send Google data to this website or to anyone other than Google and Anthropic. It does not sell the data, use it for advertising or use it to train models.</p>
+<p>Porter's use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+<h2>Removing access</h2>
+<p>Disconnecting Gmail in Porter signs it out of Google and deletes what it kept from your email. You can also remove access in <a href="https://myaccount.google.com/connections">Google Account connections</a>.</p>
+<h2>This website</h2>
 <p>This site uses no analytics or advertising scripts. GitHub Pages hosts it and may log technical information such as your IP address. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
 <h2>Questions or deletion requests</h2>
-<p>Contact the developer using the support email shown on the Porter Google consent screen or reply to your private test invitation. Please omit passwords, tokens and email contents.</p>
+<p>Contact the developer using the support email shown on the Porter Google consent screen. Please omit passwords, codes and email contents.</p>
 </article>
 </main>
 <footer><span>Porter · Private Mac preview</span><nav aria-label="Footer"><a href="./">Home</a> <a href="privacy.html" aria-current="page">Privacy policy</a> <a href="terms.html">Terms of service</a></nav></footer>
